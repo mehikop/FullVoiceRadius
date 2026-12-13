@@ -3,7 +3,7 @@ plugins {
     id 'maven-publish'
 }
 
-version = '1.0.0'
+version = project.mod_version
 group = 'su.plo.voice.fullvoiceradius'
 
 base {
