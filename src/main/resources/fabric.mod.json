@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "fullvoiceradius",
+  "version": "${version}",
+  "name": "Full Voice Radius",
+  "description": "Removes distance-based voice attenuation for Plasmo Voice. Hear players at full volume anywhere.",
+  "authors": [
+    "mehikop",
+    "TrueNether"
+  ],
+  "contact": {
+    "homepage": "https://t.me/mehikopGIT",
+    "sources": "https://github.com/mehikop/FullVoiceRadius",
+    "issues": "https://t.me/mehikopOrigon"
+  },
+  "environment": "client",
+  "icon": "assets/fullvoiceradius/icon.png",
+  "entrypoints": {
+    "main": [
+      "su.plo.voice.fullvoiceradius.FullVoiceRadius"
+    ],
+    "client": [
+      "su.plo.voice.fullvoiceradius.client.FullVoiceRadiusClient"
+    ]
+  },
+  "mixins": [
+    "fullvoiceradius.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "plasmovoice": ">=2.1.13"
+  }
+}
